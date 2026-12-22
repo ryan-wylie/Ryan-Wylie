@@ -5,8 +5,6 @@
   <img src="assets/readme/sunrise.svg" width="100%" align="top" alt="Ryan Wylie, product designer, open to new roles. I’m Ryan. I make complicated things simple. Behind the words, a train crosses a valley under snowy mountains.">
 </picture></a>
 
-<sub>Switch GitHub between light and dark. The sun does as it’s told.</sub>
-
 I like problems that other people have given up on. If something needs a page of instructions, I want to know why, and then I want to get rid of the page.
 
 ## Tech stack
